@@ -60,9 +60,9 @@ export default function Home() {
               </p>
             </div>
             <div className="mt-10 flex flex-wrap items-center gap-4">
-              <Link href="/test/love-animal" className="group inline-flex items-center gap-3 rounded-full bg-[#f0b5a5] px-6 py-3.5 font-semibold text-[#2b1524] transition hover:bg-[#ffd0c0]">
+              <a href="/test/love-animal" className="group inline-flex items-center gap-3 rounded-full bg-[#f0b5a5] px-6 py-3.5 font-semibold text-[#2b1524] transition hover:bg-[#ffd0c0]">
                 开始测评 <ArrowUpRight className="h-4 w-4 transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-              </Link>
+              </a>
               <span className="text-xs text-[#aa98a7]">已有 2,846 人发现了答案</span>
             </div>
           </div>
